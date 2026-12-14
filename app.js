@@ -221,6 +221,241 @@ const BUILTIN_TEMPLATES = {
       { id: 'mana', icon: '💧', name: 'MANA', default_max: 50 }
     ],
     tabs: { perfil: true, status: true, inventario: true, habilidades: true, historia: true, anotacoes: true }
+  },
+
+  'ordem-paranormal': {
+    id: 'ordem-paranormal', name: 'Ordem Paranormal', builtin: true,
+    classes: [
+      { id: 'combatente',   name: 'Combatente' },
+      { id: 'especialista', name: 'Especialista' },
+      { id: 'ocultista',    name: 'Ocultista' }
+    ],
+    attrs: [
+      { id: 'agi', icon: '🏃', name: 'AGILIDADE', max: 5 },
+      { id: 'for', icon: '👊', name: 'FORÇA',     max: 5 },
+      { id: 'int', icon: '🧠', name: 'INTELECTO', max: 5 },
+      { id: 'pre', icon: '💬', name: 'PRESENÇA',  max: 5 },
+      { id: 'vig', icon: '🛡️', name: 'VIGOR',     max: 5 }
+    ],
+    pericias: [
+      { id: 'acrobacia',    icon: '🤸', name: 'ACROBACIA',    max: 5 },
+      { id: 'crime',        icon: '🔓', name: 'CRIME',         max: 5 },
+      { id: 'furtividade',  icon: '🌑', name: 'FURTIVIDADE',   max: 5 },
+      { id: 'iniciativa',   icon: '⚡', name: 'INICIATIVA',    max: 5 },
+      { id: 'pilotagem',    icon: '🚗', name: 'PILOTAGEM',     max: 5 },
+      { id: 'pontaria',     icon: '🎯', name: 'PONTARIA',      max: 5 },
+      { id: 'reflexos',     icon: '💫', name: 'REFLEXOS',      max: 5 },
+      { id: 'atletismo',    icon: '🏋️', name: 'ATLETISMO',     max: 5 },
+      { id: 'luta',         icon: '🥊', name: 'LUTA',          max: 5 },
+      { id: 'atualidades',  icon: '📰', name: 'ATUALIDADES',   max: 5 },
+      { id: 'ciencias',     icon: '🔬', name: 'CIÊNCIAS',      max: 5 },
+      { id: 'investigacao', icon: '🔍', name: 'INVESTIGAÇÃO',  max: 5 },
+      { id: 'medicina',     icon: '🩺', name: 'MEDICINA',      max: 5 },
+      { id: 'ocultismo',    icon: '🔮', name: 'OCULTISMO',     max: 5 },
+      { id: 'sobrevivencia',icon: '🌲', name: 'SOBREVIVÊNCIA', max: 5 },
+      { id: 'tatica',       icon: '♟️', name: 'TÁTICA',        max: 5 },
+      { id: 'tecnologia',   icon: '💻', name: 'TECNOLOGIA',    max: 5 },
+      { id: 'adestramento', icon: '🐾', name: 'ADESTRAMENTO',  max: 5 },
+      { id: 'artes',        icon: '🎨', name: 'ARTES',         max: 5 },
+      { id: 'diplomacia',   icon: '🤝', name: 'DIPLOMACIA',    max: 5 },
+      { id: 'enganacao',    icon: '🎭', name: 'ENGANAÇÃO',     max: 5 },
+      { id: 'intimidacao',  icon: '😤', name: 'INTIMIDAÇÃO',   max: 5 },
+      { id: 'intuicao',     icon: '👁️', name: 'INTUIÇÃO',      max: 5 },
+      { id: 'percepcao',    icon: '👀', name: 'PERCEPÇÃO',     max: 5 },
+      { id: 'religiao',     icon: '✝️', name: 'RELIGIÃO',      max: 5 },
+      { id: 'vontade',      icon: '💪', name: 'VONTADE',       max: 5 },
+      { id: 'fortitude',    icon: '🛡️', name: 'FORTITUDE',     max: 5 }
+    ],
+    resources: [
+      { id: 'pv',  icon: '❤️',  name: 'VIDA (PV)',    default_max: 20 },
+      { id: 'pe',  icon: '⚡',  name: 'ESFORÇO (PE)', default_max: 10 },
+      { id: 'san', icon: '🧠',  name: 'SANIDADE',     default_max: 20 }
+    ],
+    tabs: { perfil: true, status: true, inventario: true, habilidades: true, historia: true, anotacoes: true }
+  },
+
+  'dnd-5e': {
+    id: 'dnd-5e', name: 'D&D 5ª Edição', builtin: true,
+    classes: [
+      { id: 'barbaro',     name: 'Bárbaro' },
+      { id: 'bardo',       name: 'Bardo' },
+      { id: 'clerico',     name: 'Clérigo' },
+      { id: 'druida',      name: 'Druida' },
+      { id: 'feiticeiro',  name: 'Feiticeiro' },
+      { id: 'guerreiro',   name: 'Guerreiro' },
+      { id: 'ladino',      name: 'Ladino' },
+      { id: 'mago',        name: 'Mago' },
+      { id: 'monge',       name: 'Monge' },
+      { id: 'paladino',    name: 'Paladino' },
+      { id: 'patrulheiro', name: 'Patrulheiro' },
+      { id: 'bruxo',       name: 'Bruxo' }
+    ],
+    attrs: [
+      { id: 'for', icon: '💪', name: 'FORÇA',         max: 20 },
+      { id: 'des', icon: '🏃', name: 'DESTREZA',      max: 20 },
+      { id: 'con', icon: '🛡️', name: 'CONSTITUIÇÃO',  max: 20 },
+      { id: 'int', icon: '🧠', name: 'INTELIGÊNCIA',  max: 20 },
+      { id: 'sab', icon: '👁️', name: 'SABEDORIA',     max: 20 },
+      { id: 'car', icon: '💬', name: 'CARISMA',       max: 20 }
+    ],
+    pericias: [
+      { id: 'atletismo',      icon: '🏋️', name: 'ATLETISMO',         max: 10 },
+      { id: 'acrobacia',      icon: '🤸', name: 'ACROBACIA',          max: 10 },
+      { id: 'prestidigitacao',icon: '🃏', name: 'PRESTIDIGITAÇÃO',    max: 10 },
+      { id: 'furtividade',    icon: '🌑', name: 'FURTIVIDADE',        max: 10 },
+      { id: 'arcanismo',      icon: '✨', name: 'ARCANISMO',          max: 10 },
+      { id: 'historia',       icon: '📜', name: 'HISTÓRIA',           max: 10 },
+      { id: 'investigacao',   icon: '🔍', name: 'INVESTIGAÇÃO',       max: 10 },
+      { id: 'natureza',       icon: '🌿', name: 'NATUREZA',           max: 10 },
+      { id: 'religiao',       icon: '✝️', name: 'RELIGIÃO',           max: 10 },
+      { id: 'adestramento',   icon: '🐾', name: 'ADEST. DE ANIMAIS',  max: 10 },
+      { id: 'intuicao',       icon: '💫', name: 'INTUIÇÃO',           max: 10 },
+      { id: 'medicina',       icon: '🩺', name: 'MEDICINA',           max: 10 },
+      { id: 'percepcao',      icon: '👀', name: 'PERCEPÇÃO',          max: 10 },
+      { id: 'sobrevivencia',  icon: '🌲', name: 'SOBREVIVÊNCIA',      max: 10 },
+      { id: 'atuacao',        icon: '🎭', name: 'ATUAÇÃO',            max: 10 },
+      { id: 'enganacao',      icon: '🎪', name: 'ENGANAÇÃO',          max: 10 },
+      { id: 'intimidacao',    icon: '😤', name: 'INTIMIDAÇÃO',        max: 10 },
+      { id: 'persuasao',      icon: '🤝', name: 'PERSUASÃO',          max: 10 }
+    ],
+    resources: [
+      { id: 'pv',  icon: '❤️', name: 'PONTOS DE VIDA',    default_max: 20 },
+      { id: 'pvt', icon: '💙', name: 'PV TEMPORÁRIOS',    default_max: 10 },
+      { id: 'ca',  icon: '🛡️', name: 'CLASSE DE ARMADURA',default_max: 30 }
+    ],
+    tabs: { perfil: true, status: true, inventario: true, habilidades: true, historia: true, anotacoes: true }
+  },
+
+  'call-of-cthulhu': {
+    id: 'call-of-cthulhu', name: 'Call of Cthulhu 7ª Ed.', builtin: true,
+    classes: [
+      { id: 'antiquario',  name: 'Antiquário' },
+      { id: 'artista',     name: 'Artista' },
+      { id: 'atleta',      name: 'Atleta' },
+      { id: 'cientista',   name: 'Cientista' },
+      { id: 'detetive',    name: 'Detetive Particular' },
+      { id: 'escritor',    name: 'Escritor' },
+      { id: 'jornalista',  name: 'Jornalista' },
+      { id: 'medico',      name: 'Médico' },
+      { id: 'musico',      name: 'Músico' },
+      { id: 'ocultista',   name: 'Ocultista' },
+      { id: 'policial',    name: 'Policial' },
+      { id: 'professor',   name: 'Professor' },
+      { id: 'viajante',    name: 'Viajante' }
+    ],
+    attrs: [
+      { id: 'str', icon: '💪', name: 'FORÇA (STR)',         max: 100 },
+      { id: 'con', icon: '🛡️', name: 'CONSTITUIÇÃO (CON)',  max: 100 },
+      { id: 'siz', icon: '📏', name: 'TAMANHO (SIZ)',       max: 100 },
+      { id: 'dex', icon: '🏃', name: 'DESTREZA (DEX)',      max: 100 },
+      { id: 'app', icon: '✨', name: 'APARÊNCIA (APP)',     max: 100 },
+      { id: 'int', icon: '🧠', name: 'INTELIGÊNCIA (INT)',  max: 100 },
+      { id: 'pow', icon: '🌀', name: 'FORÇA OCULTA (POW)', max: 100 },
+      { id: 'edu', icon: '📚', name: 'EDUCAÇÃO (EDU)',      max: 100 }
+    ],
+    pericias: [
+      { id: 'contabilidade',     icon: '📊', name: 'CONTABILIDADE',    max: 100 },
+      { id: 'antropologia',      icon: '🗿', name: 'ANTROPOLOGIA',     max: 100 },
+      { id: 'arqueologia',       icon: '🏛️', name: 'ARQUEOLOGIA',      max: 100 },
+      { id: 'artes',             icon: '🎨', name: 'ARTES E OFÍCIOS',  max: 100 },
+      { id: 'charme',            icon: '💝', name: 'CHARME',           max: 100 },
+      { id: 'escalar',           icon: '🧗', name: 'ESCALAR',          max: 100 },
+      { id: 'cthulhu',           icon: '🐙', name: 'MITOLOGIA CTHULHU',max: 100 },
+      { id: 'disfrace',          icon: '🎭', name: 'DISFARCE',         max: 100 },
+      { id: 'esquivar',          icon: '💨', name: 'ESQUIVAR',         max: 100 },
+      { id: 'dirigir',           icon: '🚗', name: 'DIRIGIR',          max: 100 },
+      { id: 'labia',             icon: '🗣️', name: 'LÁBIA',            max: 100 },
+      { id: 'lutar',             icon: '🥊', name: 'LUTAR (SOCO)',     max: 100 },
+      { id: 'pistola',           icon: '🔫', name: 'ARMA DE FOGO',     max: 100 },
+      { id: 'primeiros_socorros',icon: '🩹', name: 'PRIMEIROS SOCORROS',max: 100 },
+      { id: 'historia',          icon: '📜', name: 'HISTÓRIA',         max: 100 },
+      { id: 'saltar',            icon: '🤸', name: 'SALTAR',           max: 100 },
+      { id: 'biblioteca',        icon: '📚', name: 'USO DE BIBLIOTECA',max: 100 },
+      { id: 'ouvir',             icon: '👂', name: 'OUVIR',            max: 100 },
+      { id: 'ocultismo',         icon: '🔮', name: 'OCULTISMO',        max: 100 },
+      { id: 'persuadir',         icon: '🤝', name: 'PERSUADIR',        max: 100 },
+      { id: 'psicologia',        icon: '🧠', name: 'PSICOLOGIA',       max: 100 },
+      { id: 'ciencias',          icon: '🔬', name: 'CIÊNCIAS',         max: 100 },
+      { id: 'localizar',         icon: '👀', name: 'LOCALIZAR',        max: 100 },
+      { id: 'furtividade',       icon: '🌑', name: 'FURTIVIDADE',      max: 100 },
+      { id: 'nadar',             icon: '🏊', name: 'NADAR',            max: 100 },
+      { id: 'rastrear',          icon: '🐾', name: 'RASTREAR',         max: 100 }
+    ],
+    resources: [
+      { id: 'hp',   icon: '❤️', name: 'PONTOS DE VIDA', default_max: 16 },
+      { id: 'san',  icon: '🧠', name: 'SANIDADE',       default_max: 60 },
+      { id: 'luck', icon: '🍀', name: 'SORTE',          default_max: 60 },
+      { id: 'mp',   icon: '✨', name: 'PONTOS DE MAGIA',default_max: 20 }
+    ],
+    tabs: { perfil: true, status: true, inventario: true, habilidades: true, historia: true, anotacoes: true }
+  },
+
+  'vampire-masquerade': {
+    id: 'vampire-masquerade', name: 'Vampiro: A Máscara V5', builtin: true,
+    classes: [
+      { id: 'banu_haqim',  name: 'Banu Haqim' },
+      { id: 'brujah',      name: 'Brujah' },
+      { id: 'gangrel',     name: 'Gangrel' },
+      { id: 'hecata',      name: 'Hecata' },
+      { id: 'lasombra',    name: 'Lasombra' },
+      { id: 'malkavian',   name: 'Malkavian' },
+      { id: 'ministry',    name: 'The Ministry' },
+      { id: 'nosferatu',   name: 'Nosferatu' },
+      { id: 'ravnos',      name: 'Ravnos' },
+      { id: 'salubri',     name: 'Salubri' },
+      { id: 'toreador',    name: 'Toreador' },
+      { id: 'tremere',     name: 'Tremere' },
+      { id: 'tzimisce',    name: 'Tzimisce' },
+      { id: 'ventrue',     name: 'Ventrue' },
+      { id: 'sangue_fino', name: 'Sangue Fino' }
+    ],
+    attrs: [
+      { id: 'forca',        icon: '💪', name: 'FORÇA',        max: 5 },
+      { id: 'destreza',     icon: '🏃', name: 'DESTREZA',     max: 5 },
+      { id: 'vigor',        icon: '🛡️', name: 'VIGOR',        max: 5 },
+      { id: 'carisma',      icon: '💬', name: 'CARISMA',      max: 5 },
+      { id: 'manipulacao',  icon: '🎭', name: 'MANIPULAÇÃO',  max: 5 },
+      { id: 'compostura',   icon: '🧊', name: 'COMPOSTURA',   max: 5 },
+      { id: 'intel',        icon: '🧠', name: 'INTELIGÊNCIA', max: 5 },
+      { id: 'raciocinio',   icon: '⚡', name: 'RACIOCÍNIO',   max: 5 },
+      { id: 'determinacao', icon: '🎯', name: 'DETERMINAÇÃO', max: 5 }
+    ],
+    pericias: [
+      { id: 'atletismo',    icon: '🏋️', name: 'ATLETISMO',      max: 5 },
+      { id: 'briga',        icon: '🥊', name: 'BRIGA',           max: 5 },
+      { id: 'oficios',      icon: '🔧', name: 'OFÍCIOS',         max: 5 },
+      { id: 'conducao',     icon: '🚗', name: 'CONDUÇÃO',        max: 5 },
+      { id: 'armas_fogo',   icon: '🔫', name: 'ARMAS DE FOGO',  max: 5 },
+      { id: 'armas_brancas',icon: '⚔️', name: 'ARMAS BRANCAS',  max: 5 },
+      { id: 'furtividade',  icon: '🌑', name: 'FURTIVIDADE',    max: 5 },
+      { id: 'sobrevivencia',icon: '🌲', name: 'SOBREVIVÊNCIA',  max: 5 },
+      { id: 'animais',      icon: '🐾', name: 'TRATO C/ ANIMAIS',max: 5 },
+      { id: 'etiqueta',     icon: '🎩', name: 'ETIQUETA',        max: 5 },
+      { id: 'perspicacia',  icon: '👁️', name: 'PERSPICÁCIA',     max: 5 },
+      { id: 'intimidacao',  icon: '😤', name: 'INTIMIDAÇÃO',     max: 5 },
+      { id: 'lideranca',    icon: '👑', name: 'LIDERANÇA',       max: 5 },
+      { id: 'performance',  icon: '🎭', name: 'PERFORMANCE',     max: 5 },
+      { id: 'persuasao',    icon: '🤝', name: 'PERSUASÃO',       max: 5 },
+      { id: 'malandragem',  icon: '🎲', name: 'MALANDRAGEM',     max: 5 },
+      { id: 'subterfugio',  icon: '🎪', name: 'SUBTERFÚGIO',     max: 5 },
+      { id: 'academicos',   icon: '📚', name: 'ACADÊMICOS',      max: 5 },
+      { id: 'percepcao',    icon: '👀', name: 'PERCEPÇÃO',       max: 5 },
+      { id: 'financas',     icon: '💰', name: 'FINANÇAS',        max: 5 },
+      { id: 'investigacao', icon: '🔍', name: 'INVESTIGAÇÃO',    max: 5 },
+      { id: 'medicina',     icon: '🩺', name: 'MEDICINA',        max: 5 },
+      { id: 'ocultismo',    icon: '🔮', name: 'OCULTISMO',       max: 5 },
+      { id: 'politica',     icon: '🏛️', name: 'POLÍTICA',        max: 5 },
+      { id: 'ciencias',     icon: '🔬', name: 'CIÊNCIAS',        max: 5 },
+      { id: 'tecnologia',   icon: '💻', name: 'TECNOLOGIA',      max: 5 }
+    ],
+    resources: [
+      { id: 'saude',     icon: '❤️', name: 'SAÚDE',              default_max: 8 },
+      { id: 'vontade',   icon: '💜', name: 'FORÇA DE VONTADE',   default_max: 8 },
+      { id: 'fome',      icon: '🩸', name: 'FOME',               default_max: 5 },
+      { id: 'humanidade',icon: '✨', name: 'HUMANIDADE',         default_max: 10 },
+      { id: 'potencia',  icon: '🔺', name: 'POTÊNCIA DE SANGUE', default_max: 10 }
+    ],
+    tabs: { perfil: true, status: true, inventario: true, habilidades: true, historia: true, anotacoes: true }
   }
 };
 

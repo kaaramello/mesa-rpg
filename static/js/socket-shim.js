@@ -590,7 +590,12 @@ class SocketShim {
       if (raw) {
         try {
           const sheet = JSON.parse(raw);
-          const vitals = this._extractVitals(sheet);
+          // Vitais do DB têm prioridade sobre o que está no localStorage
+          // (o DB reflete o HP atual depois de dano/cura; o localStorage reflete o último Salvar)
+          const sheetVitals = this._extractVitals(sheet);
+          const vitals = Object.keys(this._myVitals).length > 0
+            ? { ...sheetVitals, ...this._myVitals }
+            : sheetVitals;
           this._myVitals = vitals;
           await db.from('player_sheets').upsert({
             room_id: rid, session_id: this.id, player_name: this.playerName,

@@ -97,10 +97,13 @@ class SocketShim {
       .on('postgres_changes', { event: '*',      schema: 'public', table: 'templates' }, () => this._refreshTemplates())
       .subscribe(async (status) => {
         if (status !== 'SUBSCRIBED') return;
-        // Lê nível salvo do banco antes de rastrear presença
+        // Lê vitais salvos do banco antes de rastrear presença
         const { data: myRow } = await db.from('player_sheets').select('vitals').eq('room_id', this.roomId).eq('session_id', this.id).single();
-        if (myRow?.vitals?.level !== undefined) this._myLevel = myRow.vitals.level;
-        if (myRow?.vitals?.bonus_level !== undefined) this._myBonus = myRow.vitals.bonus_level;
+        if (myRow?.vitals) {
+          this._myVitals = myRow.vitals;
+          if (myRow.vitals.level !== undefined) this._myLevel = myRow.vitals.level;
+          if (myRow.vitals.bonus_level !== undefined) this._myBonus = myRow.vitals.bonus_level;
+        }
         await this._ch.track({
           name: this.playerName, is_gm: this.isGM, token: this.id,
           vitals: this._myVitals, level: this._myLevel, bonus_level: this._myBonus
